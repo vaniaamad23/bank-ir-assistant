@@ -1,0 +1,84 @@
+metric,period,value,unit,source_doc,source_page,notes
+net_special_commission_income,FY2025,13071506,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Consolidated Statement of Income
+net_special_commission_income,FY2024,12873267,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Comparative figure in FY2025 statements
+net_special_commission_income,FY2023,12414278,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,Consolidated Statement of Income
+net_special_commission_income,FY2022,10052445,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,Comparative figure in FY2023 statements
+net_special_commission_income,1Q2025,3282000,SAR_000,Riyad Bank 1Q 2025 Earnings Presentation.pdf,p.10,Quarterly NSCI figure
+net_special_commission_income,1Q2024,3051000,SAR_000,Riyad Bank 1Q 2025 Earnings Presentation.pdf,p.10,Comparative quarterly figure
+net_special_commission_income,2Q2025,3200000,SAR_000,Riyad Bank 2Q 2025 Earnings Presentation.pdf,p.10,Computed: 1H25 (6482) - 1Q25 (3282)
+net_special_commission_income,2Q2024,3096000,SAR_000,Riyad Bank 2Q 2025 Earnings Presentation.pdf,p.10,Computed: 1H24 (6147) - 1Q24 (3051)
+net_special_commission_income,3Q2025,3185000,SAR_000,Riyad Bank 3Q 2025 Earnings Presentation.pdf,p.9,Computed: 9M25 (9667) - 1H25 (6482)
+net_special_commission_income,3Q2024,3294000,SAR_000,Riyad Bank 3Q 2025 Earnings Presentation.pdf,p.9,Computed: 9M24 (9441) - 1H24 (6147)
+net_special_commission_income,4Q2025,3405000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.12,Computed: FY25 (13072) - 9M25 (9667)
+net_special_commission_income,4Q2024,3432000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.12,Computed: FY24 (12873) - 9M24 (9441)
+special_commission_income,FY2025,27082891,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Gross interest income
+special_commission_income,FY2024,24182126,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Comparative figure
+special_commission_income,FY2023,20606115,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+special_commission_expense,FY2025,14011385,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+special_commission_expense,FY2024,11308859,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+special_commission_expense,FY2023,8191837,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+fee_and_commission_income_net,FY2025,3478525,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+fee_and_commission_income_net,FY2024,2990940,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+fee_and_commission_income_net,FY2023,2384621,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+total_operating_income,FY2025,18381116,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Total operating income net
+total_operating_income,FY2024,17284531,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+total_operating_income,FY2023,15898838,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+total_operating_income,1Q2025,4559000,SAR_000,Riyad Bank 1Q 2025 Earnings Presentation.pdf,p.14,Approximate from earnings presentation
+total_operating_income,2Q2025,4761000,SAR_000,Riyad Bank 2Q 2025 Earnings Presentation.pdf,p.14,Computed: 1H25 (~9320) - 1Q25 (~4559)
+total_operating_income,3Q2025,4391000,SAR_000,Riyad Bank 3Q 2025 Earnings Presentation.pdf,p.13,Computed: 9M25 (~13711) - 1H25 (~9320)
+total_operating_income,4Q2025,4670000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.16,Computed: FY25 (18381) - 9M25 (~13711)
+total_operating_expenses,FY2025,6807217,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Total operating expenses net
+total_operating_expenses,FY2024,6917947,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+total_operating_expenses,FY2023,6040312,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+salaries_and_employee_expenses,FY2025,2833941,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+salaries_and_employee_expenses,FY2024,2752215,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+salaries_and_employee_expenses,FY2023,2542164,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+impairment_charge_credit_losses,FY2025,1361983,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Impairment charge for credit losses and other financial assets net
+impairment_charge_credit_losses,FY2024,1620728,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+impairment_charge_credit_losses,FY2023,1875464,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+impairment_charge_credit_losses,1Q2025,332000,SAR_000,Riyad Bank 1Q 2025 Earnings Presentation.pdf,p.13,Quarterly impairment charge
+impairment_charge_credit_losses,2Q2025,292000,SAR_000,Riyad Bank 2Q 2025 Earnings Presentation.pdf,p.13,Computed: 1H25 (624) - 1Q25 (332)
+impairment_charge_credit_losses,3Q2025,311000,SAR_000,Riyad Bank 3Q 2025 Earnings Presentation.pdf,p.12,Computed: 9M25 (935) - 1H25 (624)
+impairment_charge_credit_losses,4Q2025,430000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.15,Computed: FY25 (1365) - 9M25 (935)
+net_income,FY2025,10410951,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Net income for the year
+net_income,FY2024,9321894,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+net_income,FY2023,8045844,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+net_income,1Q2025,2486000,SAR_000,Riyad Bank 1Q 2025 Earnings Presentation.pdf,p.14,Quarterly net income
+net_income,1Q2024,2073000,SAR_000,Riyad Bank 1Q 2025 Earnings Presentation.pdf,p.14,
+net_income,2Q2025,2597000,SAR_000,Riyad Bank 2Q 2025 Earnings Presentation.pdf,p.14,Computed: 1H25 (5083) - 1Q25 (2486)
+net_income,2Q2024,2337000,SAR_000,Riyad Bank 2Q 2025 Earnings Presentation.pdf,p.14,Computed: 1H24 (4410) - 1Q24 (2073)
+net_income,3Q2025,2687000,SAR_000,Riyad Bank 3Q 2025 Earnings Presentation.pdf,p.13,Computed: 9M25 (7770) - 1H25 (5083)
+net_income,3Q2024,2655000,SAR_000,Riyad Bank 3Q 2025 Earnings Presentation.pdf,p.13,Computed: 9M24 (7065) - 1H24 (4410)
+net_income,4Q2025,2641000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.16,Computed: FY25 (10411) - 9M25 (7770)
+net_income,4Q2024,2257000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.16,Computed: FY24 (9322) - 9M24 (7065)
+zakat,FY2025,1196756,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+zakat,FY2024,1075044,SAR_000,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+zakat,FY2023,924955,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+eps,FY2025,3.29,SAR,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,Basic and diluted earnings per share
+eps,FY2024,3.01,SAR,FY2025 Riyad Bank Financial Statements - En.pdf,p.10,
+eps,FY2023,2.58,SAR,FY2023 Riyad Bank Financial Statements - En.pdf,p.11,
+total_assets,FY2025,519500000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.2,Total assets approximate from earnings highlights
+total_assets,FY2024,451400000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.10,Total assets prior year
+total_assets,FY2023,386848929,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.10,Consolidated Statement of Financial Position
+loans_and_advances_net,FY2025,373300000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.2,
+loans_and_advances_net,FY2024,320100000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.10,
+loans_and_advances_net,FY2023,274398246,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.10,
+customer_deposits,FY2025,331700000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.11,
+customer_deposits,FY2024,306400000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.11,
+customer_deposits,FY2023,254907624,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.10,
+total_liabilities,FY2025,444000000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.11,
+total_liabilities,FY2024,383000000,SAR_000,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.11,
+total_liabilities,FY2023,326590858,SAR_000,FY2023 Riyad Bank Financial Statements - En.pdf,p.10,
+roe,FY2025,16.9,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.2,Return on Equity
+roe,FY2024,16.5,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.9,
+nim,FY2025,2.88,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.12,Net Special Commission Income margin
+nim,FY2024,3.40,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.12,
+cost_to_income_ratio,FY2025,29.6,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.14,
+cost_to_income_ratio,FY2024,30.6,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.14,
+npl_ratio,FY2025,0.79,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.15,Non-performing loans ratio
+npl_ratio,FY2024,0.98,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.15,
+npl_coverage_ratio,FY2025,150.1,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.15,
+total_car,FY2025,18.4,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.2,Total Capital Adequacy Ratio
+tier_1_ratio,FY2025,16.0,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.9,
+cost_of_credit_risk,FY2025,0.39,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.15,
+cost_of_credit_risk,FY2024,0.53,percent,Riyad Bank 4Q 2025 Earnings Presentation.pdf,p.15,

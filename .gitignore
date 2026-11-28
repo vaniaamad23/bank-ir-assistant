@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+chroma_db/
+data/pdfs/*.pdf
+.DS_Store
+.env
+
+logs/
