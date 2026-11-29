@@ -276,7 +276,7 @@ METRIC_ALIASES = [
     ("net_income", ["net income", "profit", "earnings", "bottom line"]),
     ("nim", ["nim", "margin"]),
     ("npl_ratio", ["npl", "non-performing"]),
-    ("cost_to_income_ratio", ["cost to income"]),
+    ("cost_to_income_ratio", ["cost to income", "cost-to-income"]),
     ("total_car", ["capital adequacy", "car"]),
 ]
 
@@ -661,7 +661,8 @@ def _direct_quant_answer(question: str) -> dict | None:
             elif "compared to" in q or "compared with" in q or "compare to" in q or "compare with" in q:
                 start, end = second, first
             else:
-                start, end = first, second
+                # No explicit direction: compare the earlier period with the later one.
+                start, end = sorted([first, second], key=_period_sort_key)
             change = end["value"] - start["value"]
             pct = change / start["value"] * 100 if start["value"] else 0
             calc = tools.calculate(f"({end['value']} - {start['value']}) / {start['value']} * 100")
